@@ -1,0 +1,16 @@
+/vendor/
+
+# Render output
+*.ppm
+*.png
+!docs/*.png
+
+# Temporary tiles from parallel renders
+*.rgb
+
+# Local tooling
+.phpunit.cache/
+.php-cs-fixer.cache
+.idea/
+.vscode/
+.DS_Store
